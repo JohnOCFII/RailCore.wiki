@@ -1,5 +1,17 @@
 These settings were developed on 6061-T6 and Mic 6 aluminum by Adam Haile. Added Metric equivalents.
 
+``` 
+Note from Sliptonic:
+I wish we were more consistent in our terminology. 'Feed Per Tooth' seems to be in common use among tool users but 
+manufacturers seem to prefer 'chipload'. I used 'chipload' in the toolbit attributes. 
+I wish we had used 'Depth of Cut (DOC)' and 'Width of Cut (WOC)' from the beginning but we didn't. 
+
+So I would suggest the following terms to be consistent with Path:
+Instead of FPT, use 'chipload'
+instead of DOC, use 'step down'
+instead of WOC, use 'step over'
+```
+
 ## 1/8" 2-Flute Uncoated Carbide
 
 End mill from [OnlineCarbide.com](http://www.onlinecarbide.com/211250.html)
